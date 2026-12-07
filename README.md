@@ -1,142 +1,85 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/hero-dark.svg">
+  <img alt="Jaswanth Sri Sai Venkat Dangeti. AI Systems Engineer and Full-Stack Product Builder." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/hero-light.svg" width="100%">
+</picture>
 
-<img src="assets/header-dark.svg#gh-dark-mode-only" alt="Jaswanth Sri Sai Venkat Dangeti, AI Systems Engineer and Full-Stack Product Builder" width="100%" />
-<img src="assets/header-light.svg#gh-light-mode-only" alt="Jaswanth Sri Sai Venkat Dangeti, AI Systems Engineer and Full-Stack Product Builder" width="100%" />
+<br>
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-about-dark.svg">
+  <img alt="01 About" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-about-light.svg" width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=Local-first+AI+that+runs+on+real+limits;Privacy+by+design%2C+not+as+an+afterthought;From+model+to+deployed+product" alt="Typing animation" />
+I build AI software that has to work under real limits: small machines, no GPU, weak or no network, and data that must stay private.
 
-<br /><br />
+Right now I am building **171-code** for Smart India Hackathon 2026 (ISRO problem statement 26171). It is a browser agent that removes personal data on the device before anything reaches a cloud model.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://jaswanth.dpdns.org/)
+<br>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-selected-work-dark.svg">
+  <img alt="02 Selected work" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-selected-work-light.svg" width="100%">
+</picture>
 
-<br />
+#### 171-code
+On-device privacy layer for cloud AI. Personal data is masked in the browser before any cloud call.<br>
+<sub>TYPESCRIPT &nbsp;·&nbsp; IN PROGRESS &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/171-code">CODE</a></sub>
 
-## About
+#### Vaani Tutor
+A voice-first tutor that helps Class 9 and 10 students learn in Telugu.<br>
+<sub>PYTHON &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://vaani-tutor.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/bolo-tutor">CODE</a></sub>
 
-I build AI products for real constraints: limited memory, CPU-only machines, weak networks, and private data.
+#### AuthentiTrace
+Rule-based media authenticity checks. Every result is written to a hash-chained audit ledger, so nobody can quietly change it later.<br>
+<sub>PYTHON &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://authenti-trace.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/AuthentiTrace">CODE</a></sub>
 
-I am currently building **171-code**, a browser agent for SIH 2026 (ISRO problem statement 26171). It masks personal data on the device before a cloud model sees it.
+#### Komute-Local
+Offline driver verification. Licence barcode, face match and number plate checks run on a plain CPU.<br>
+<sub>PYTHON &nbsp;·&nbsp; PROTOTYPE &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/Komute-Local">CODE</a></sub>
 
-**Core stack:** Python, FastAPI, Celery, Redis, pgvector, Next.js 16, React 19, TypeScript, Tailwind CSS 4
+#### Physiq-AI
+Workout logs, food tracking and an AI coach in one app.<br>
+<sub>REACT · SUPABASE · GEMINI &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://physiq-ai.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/Physiq-AI">CODE</a></sub>
 
-<br />
+#### RAG-QB-answerer
+Answers question banks from your own reference documents. Java 21 backend with no external JARs.<br>
+<sub>JAVA &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/RAG-QB-answerer">CODE</a></sub>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<sub>More work, including a Rust file explorer and quantized OCR models, is in <a href="https://github.com/jassu-Workspace?tab=repositories">repositories</a>.</sub>
 
-<br />
+<br>
 
-## Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-stack-dark.svg">
+  <img alt="03 Stack" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-stack-light.svg" width="100%">
+</picture>
 
-**171-code** &nbsp;![In progress](https://img.shields.io/badge/status-In%20progress-F59E0B?style=flat-square)
-<br />
-On-device privacy layer for cloud AI. Personal data is masked in the browser before any cloud call.
-`TypeScript` · [Repository](https://github.com/jassu-Workspace/171-code)
+**AI and ML** &nbsp; RAG, embeddings and pgvector, ONNX Runtime Web (WebGPU, WASM), quantized models on CPU, Gemini and Groq APIs<br>
+**Backend** &nbsp; Python, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21<br>
+**Frontend** &nbsp; TypeScript, React 19, Next.js 16, Tailwind CSS 4<br>
+**Systems** &nbsp; Rust, Git, GitHub Actions, Vercel
 
-<br />
+<br>
 
-**Vaani Tutor** (`bolo-tutor`) &nbsp;![Live](https://img.shields.io/badge/status-Live-22C55E?style=flat-square)
-<br />
-Voice-first tutor that helps Class 9 and 10 students learn in Telugu.
-`Python` · [Live app](https://vaani-tutor.vercel.app) · [Repository](https://github.com/jassu-Workspace/bolo-tutor)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-numbers-dark.svg">
+  <img alt="04 Numbers" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-numbers-light.svg" width="100%">
+</picture>
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stats-dark.svg">
+  <img alt="Contributions, streaks, a contribution heatmap and languages for the last 12 months" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stats-light.svg" width="100%">
+</picture>
 
-**Physiq-AI** &nbsp;![Live](https://img.shields.io/badge/status-Live-22C55E?style=flat-square)
-<br />
-Fitness and nutrition app with workout logs, food tracking, and an AI coach.
-`React` · `Supabase` · `Gemini` · [Live app](https://physiq-ai.vercel.app) · [Repository](https://github.com/jassu-Workspace/Physiq-AI)
+<br>
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-contact-dark.svg">
+  <img alt="05 Contact" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-contact-light.svg" width="100%">
+</picture>
 
-**AuthentiTrace** &nbsp;![Live](https://img.shields.io/badge/status-Live-22C55E?style=flat-square)
-<br />
-Rule-based media authenticity checks. Each result is written to a hash-chained audit ledger.
-`Python` · [Live app](https://authenti-trace.vercel.app) · [Repository](https://github.com/jassu-Workspace/AuthentiTrace)
+**Portfolio** &nbsp; [jaswanth.dpdns.org](https://jaswanth.dpdns.org/)
 
-<br />
+<br>
 
-**Komute-Local** &nbsp;![Prototype](https://img.shields.io/badge/status-Prototype-64748B?style=flat-square)
-<br />
-Offline driver verification: licence barcode, face match, and number plate checks on a CPU.
-`Python` · [Repository](https://github.com/jassu-Workspace/Komute-Local)
-
-<br />
-
-**RAG-QB-answerer** &nbsp;![Prototype](https://img.shields.io/badge/status-Prototype-64748B?style=flat-square)
-<br />
-Answers question banks from your own reference documents. Java 21 backend with no external JARs.
-`Java` · [Repository](https://github.com/jassu-Workspace/RAG-QB-answerer)
-
-<br />
-
-All repositories: [github.com/jassu-Workspace](https://github.com/jassu-Workspace?tab=repositories)
-
-<br />
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-<br />
-
-## Skills
-
-| AI and ML | Backend | Frontend and tooling |
-|:---|:---|:---|
-| Gemini, Groq APIs | FastAPI, Celery | TypeScript, React 19 |
-| Retrieval-augmented generation | Redis task queues | Next.js 16, Tailwind CSS 4 |
-| pgvector and embeddings | PostgreSQL, Supabase | Git, GitHub, Vercel |
-| ONNX Runtime Web (WebGPU, WASM) | Java 21 services | Rust for desktop tools |
-| Quantized models on CPU | REST API design | Secure coding practices |
-
-<br />
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-
-<br /><br />
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-<br />
-
-## GitHub
-
-<div align="center">
-
-<img alt="GitHub stats and top languages" src="assets/stats-dark.svg#gh-dark-mode-only" width="840" />
-<img alt="GitHub stats and top languages" src="assets/stats-light.svg#gh-light-mode-only" width="840" />
-
-<br />
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jassu-Workspace&hide_border=true&background=0B1120&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=CBD5E1&sideNums=F8FAFC&dates=94A3B8#gh-dark-mode-only" />
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jassu-Workspace&hide_border=true&background=F8FAFC&ring=0891B2&fire=DB2777&currStreakLabel=0E7490&sideLabels=334155&sideNums=0F172A&dates=64748B#gh-light-mode-only" />
-
-</div>
-
-<br />
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-<br />
-
-## Contact
-
-Open to conversations about AI products, hackathon teams, and engineering roles.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://jaswanth.dpdns.org/)
+<sub>Numbers regenerate every day with GitHub Actions. Type is Inter and JetBrains Mono, both under the SIL Open Font License.</sub>
