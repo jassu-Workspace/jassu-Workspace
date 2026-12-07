@@ -357,6 +357,49 @@ def card(theme, index, title, status, pitch, tags, stack):
 """
 
 
+STACK_GROUPS = [
+    ("01  AI AND ML", ["RAG pipelines", "Embeddings, pgvector", "ONNX Runtime Web", "WebGPU and WASM", "Quantized models", "Gemini, Groq APIs"]),
+    ("02  BACKEND AND DATA", ["Python 3.12", "FastAPI", "Celery, Redis", "PostgreSQL", "Supabase", "Java 21"]),
+    ("03  FRONTEND", ["TypeScript", "React 19", "Next.js 16", "Tailwind CSS 4"]),
+    ("04  SYSTEMS AND TOOLS", ["Rust", "Git, GitHub Actions", "Vercel"]),
+]
+
+
+def stack_panel(theme):
+    """Four grouped columns; items appear one after another."""
+    t = THEMES[theme]
+    gap = 32
+    cw = (INNER - 3 * gap) / 4
+    lead, y0 = 40, 44
+    out = []
+    rows = max(len(items) for _, items in STACK_GROUPS)
+    for c, (label_, items) in enumerate(STACK_GROUPS):
+        x = M + c * (cw + gap)
+        out.append(f'<g class="fade" style="animation-delay:{c * .1:.2f}s">'
+                   f'<rect x="{x:.1f}" y="{y0 - 26}" width="28" height="3" fill="{t["accent"]}"/>'
+                   f'<text x="{x:.1f}" y="{y0}" class="n">{label_}</text></g>')
+        for r, item in enumerate(items):
+            y = y0 + 30 + (r + 1) * lead - 14
+            out.append(f'<g class="fade" style="animation-delay:{.25 + c * .1 + r * .06:.2f}s">'
+                       f'<line x1="{x:.1f}" y1="{y + 14:.1f}" x2="{x + cw:.1f}" y2="{y + 14:.1f}" class="rule"/>'
+                       f'<text x="{x:.1f}" y="{y:.1f}" class="b">{html.escape(item)}</text></g>')
+    h = round(y0 + 30 + rows * lead + 16)
+    alt = "; ".join(f"{l.split(maxsplit=1)[1].title()}: {', '.join(i)}" for l, i in STACK_GROUPS)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{html.escape(alt)}">
+<style>
+{font_css("T", "MB")}
+.b{{font-family:'T';font-size:23px;fill:{t["fg"]}}}
+.n{{font-family:'MB';font-weight:700;font-size:15px;letter-spacing:2px;fill:{t["accent"]}}}
+.rule{{stroke:{t["line"]};stroke-width:1}}
+.fade{{animation:fade .7s cubic-bezier(.2,.8,.2,1) backwards}}
+@keyframes fade{{from{{opacity:0;transform:translateY(10px)}}}}
+{REDUCED_MOTION}
+</style>
+{"".join(out)}
+</svg>
+"""
+
+
 def main():
     for theme in THEMES:
         (ASSETS / f"hero-{theme}.svg").write_text(hero(theme), encoding="utf-8")
@@ -367,6 +410,7 @@ def main():
             (ASSETS / f"contact-{slug}-{theme}.svg").write_text(
                 tile(theme, index, title, value, round(i * 0.15, 2)), encoding="utf-8")
         (ASSETS / f"stack-marquee-{theme}.svg").write_text(marquee(theme), encoding="utf-8")
+        (ASSETS / f"stack-{theme}.svg").write_text(stack_panel(theme), encoding="utf-8")
         (ASSETS / f"about-{theme}.svg").write_text(about(theme), encoding="utf-8")
         for i, (slug, *fields) in enumerate(PROJECTS, start=1):
             (ASSETS / f"project-{slug}-{theme}.svg").write_text(card(theme, i, *fields), encoding="utf-8")

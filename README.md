@@ -68,10 +68,10 @@
   <img alt="" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-marquee-light.svg" width="100%">
 </picture>
 
-**AI and ML** &nbsp; RAG, embeddings and pgvector, ONNX Runtime Web (WebGPU, WASM), quantized models on CPU, Gemini and Groq APIs<br>
-**Backend** &nbsp; Python, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21<br>
-**Frontend** &nbsp; TypeScript, React 19, Next.js 16, Tailwind CSS 4<br>
-**Systems** &nbsp; Rust, Git, GitHub Actions, Vercel
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-dark.svg">
+  <img alt="AI and ML: RAG pipelines, embeddings and pgvector, ONNX Runtime Web, WebGPU and WASM, quantized models, Gemini and Groq APIs. Backend and data: Python 3.12, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21. Frontend: TypeScript, React 19, Next.js 16, Tailwind CSS 4. Systems and tools: Rust, Git, GitHub Actions, Vercel." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-light.svg" width="100%">
+</picture>
 
 <br>
 
