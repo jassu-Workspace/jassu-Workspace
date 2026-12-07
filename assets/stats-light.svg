@@ -17,7 +17,7 @@
 </style>
 <text x="56" y="40" class="m mu">LAST 12 MONTHS</text>
 <text x="1144" y="40" text-anchor="end" class="m mu">UPDATED 2026-12-07</text>
-<g class="fade" style="animation-delay:0.10s"><text x="56.0" y="140" class="d" font-size="88" fill="#0E0E0C">229</text><text x="58.0" y="174" class="m mu">CONTRIBUTIONS</text></g>
+<g class="fade" style="animation-delay:0.10s"><text x="56.0" y="140" class="d" font-size="88" fill="#0E0E0C">231</text><text x="58.0" y="174" class="m mu">CONTRIBUTIONS</text></g>
 <g class="fade" style="animation-delay:0.22s"><text x="418.7" y="140" class="d" font-size="88" fill="#E8490F">1</text><text x="420.7" y="174" class="m mu">DAY CURRENT STREAK</text></g>
 <g class="fade" style="animation-delay:0.34s"><text x="781.3" y="140" class="d" font-size="88" fill="#0E0E0C">4</text><text x="783.3" y="174" class="m mu">DAY LONGEST STREAK</text></g>
 <text x="56.0" y="224" class="m mu sm">DEC</text>
@@ -512,22 +512,22 @@
 <rect x="1128.0" y="395.2" width="12" height="12" rx="2" fill="#E8490F"/>
 <text x="56" y="406.2" class="m mu sm">ONE SQUARE = ONE DAY</text>
 <line x1="56" y1="436.2" x2="1144" y2="436.2" class="rule"/>
-<text x="56.0" y="498.2" class="d" font-size="40" fill="#0E0E0C">191</text><text x="57.0" y="524.2" class="m mu sm">COMMITS</text>
+<text x="56.0" y="498.2" class="d" font-size="40" fill="#0E0E0C">193</text><text x="57.0" y="524.2" class="m mu sm">COMMITS</text>
 <text x="273.6" y="498.2" class="d" font-size="40" fill="#0E0E0C">15</text><text x="274.6" y="524.2" class="m mu sm">PULL REQUESTS</text>
 <text x="491.2" y="498.2" class="d" font-size="40" fill="#0E0E0C">17</text><text x="492.2" y="524.2" class="m mu sm">REPOSITORIES</text>
 <text x="708.8" y="498.2" class="d" font-size="40" fill="#0E0E0C">4</text><text x="709.8" y="524.2" class="m mu sm">STARS</text>
 <text x="926.4" y="498.2" class="d" font-size="40" fill="#0E0E0C">2</text><text x="927.4" y="524.2" class="m mu sm">FOLLOWERS</text>
 <line x1="56" y1="560.2" x2="1144" y2="560.2" class="rule"/>
 <text x="56" y="586.2" class="m mu sm">LANGUAGES BY CODE SIZE</text>
-<rect class="grow" x="56.0" y="600.2" width="862.2" height="10" fill="#E8490F" fill-opacity="1" style="animation-delay:1.20s"/>
-<rect class="grow" x="918.2" y="600.2" width="73.8" height="10" fill="#0E0E0C" fill-opacity="0.75" style="animation-delay:1.28s"/>
-<rect class="grow" x="992.0" y="600.2" width="54.0" height="10" fill="#0E0E0C" fill-opacity="0.55" style="animation-delay:1.36s"/>
-<rect class="grow" x="1046.0" y="600.2" width="40.6" height="10" fill="#0E0E0C" fill-opacity="0.4" style="animation-delay:1.44s"/>
-<rect class="grow" x="1086.6" y="600.2" width="17.9" height="10" fill="#0E0E0C" fill-opacity="0.28" style="animation-delay:1.52s"/>
-<rect class="grow" x="1104.5" y="600.2" width="10.3" height="10" fill="#0E0E0C" fill-opacity="0.18" style="animation-delay:1.60s"/>
-<rect x="56.0" y="634.2" width="10" height="10" fill="#E8490F" fill-opacity="1"/><text x="76.0" y="644.2" class="m">TYPESCRIPT<tspan class="mu"> 79.2%</tspan></text>
+<rect class="grow" x="56.0" y="600.2" width="860.4" height="10" fill="#E8490F" fill-opacity="1" style="animation-delay:1.20s"/>
+<rect class="grow" x="916.4" y="600.2" width="73.7" height="10" fill="#0E0E0C" fill-opacity="0.75" style="animation-delay:1.28s"/>
+<rect class="grow" x="990.1" y="600.2" width="56.2" height="10" fill="#0E0E0C" fill-opacity="0.55" style="animation-delay:1.36s"/>
+<rect class="grow" x="1046.2" y="600.2" width="40.5" height="10" fill="#0E0E0C" fill-opacity="0.4" style="animation-delay:1.44s"/>
+<rect class="grow" x="1086.7" y="600.2" width="17.8" height="10" fill="#0E0E0C" fill-opacity="0.28" style="animation-delay:1.52s"/>
+<rect class="grow" x="1104.6" y="600.2" width="10.3" height="10" fill="#0E0E0C" fill-opacity="0.18" style="animation-delay:1.60s"/>
+<rect x="56.0" y="634.2" width="10" height="10" fill="#E8490F" fill-opacity="1"/><text x="76.0" y="644.2" class="m">TYPESCRIPT<tspan class="mu"> 79.1%</tspan></text>
 <rect x="418.7" y="634.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.75"/><text x="438.7" y="644.2" class="m">RUST<tspan class="mu"> 6.8%</tspan></text>
-<rect x="781.3" y="634.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.55"/><text x="801.3" y="644.2" class="m">PYTHON<tspan class="mu"> 5.0%</tspan></text>
+<rect x="781.3" y="634.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.55"/><text x="801.3" y="644.2" class="m">PYTHON<tspan class="mu"> 5.2%</tspan></text>
 <rect x="56.0" y="662.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.4"/><text x="76.0" y="672.2" class="m">HTML<tspan class="mu"> 3.7%</tspan></text>
 <rect x="418.7" y="662.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.28"/><text x="438.7" y="672.2" class="m">JAVA<tspan class="mu"> 1.6%</tspan></text>
 <rect x="781.3" y="662.2" width="10" height="10" fill="#0E0E0C" fill-opacity="0.18"/><text x="801.3" y="672.2" class="m">JAVASCRIPT<tspan class="mu"> 0.9%</tspan></text>
