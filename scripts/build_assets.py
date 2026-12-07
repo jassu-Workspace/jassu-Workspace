@@ -4,6 +4,8 @@
 Needs fontTools (to measure text so the name block is set flush to both margins).
 The daily CI job does not run this file.
 """
+import html
+
 from fontTools.ttLib import TTFont
 
 from brand import ASSETS, FONT_DIR, REDUCED_MOTION, THEMES, font_css
@@ -20,6 +22,28 @@ _CMAP, _HMTX = _display.getBestCmap(), _display["hmtx"]
 def em_width(text):
     """Advance width of text in em for the display face (kerning ignored, textLength corrects it)."""
     return sum(_HMTX[_CMAP[ord(ch)]][0] for ch in text) / _UPM
+
+
+_text = TTFont(FONT_DIR / "inter-400.woff2")
+_T_UPM, _T_CMAP, _T_HMTX = _text["head"].unitsPerEm, _text.getBestCmap(), _text["hmtx"]
+
+
+def wrap(text, size, max_width, display=False):
+    """Greedy word wrap using real glyph advances (display = Inter Black, else Inter Regular)."""
+    def width(s):
+        if display:
+            return em_width(s) * size
+        return sum(_T_HMTX[_T_CMAP[ord(ch)]][0] for ch in s) / _T_UPM * size
+
+    lines, line = [], ""
+    for word in text.split():
+        trial = f"{line} {word}".strip()
+        if line and width(trial) > max_width:
+            lines.append(line)
+            line = word
+        else:
+            line = trial
+    return lines + [line] if line else lines
 
 
 SECTIONS = [("01", "About"), ("02", "Selected work"), ("03", "Stack"), ("04", "Numbers"), ("05", "Contact")]
@@ -203,6 +227,136 @@ def marquee(theme):
 """
 
 
+ABOUT_HEADLINE = "I build AI systems that run where the data lives: on the device, offline, and private by default."
+ABOUT_COLUMNS = [
+    ("01  ON-DEVICE AI", "Inference in the browser with ONNX Runtime Web on WebGPU and WASM. Quantized models that run on a plain CPU."),
+    ("02  LLM SYSTEMS", "RAG over real documents with pgvector. Agents whose safety checks live in code, not in the prompt."),
+    ("03  PRODUCT ENGINEERING", "FastAPI, Celery and Redis on the back end. Next.js and React on the front. Deployed, not just demoed."),
+]
+ABOUT_ROLES = "AI SYSTEMS ENGINEER  ·  ML ENGINEER (LLM / RAG)  ·  FULL-STACK AI ENGINEER"
+
+# slug, title, status, one-line pitch, role tags, stack
+PROJECTS = [
+    ("171-code", "171-code", "IN PROGRESS",
+     "Browser agent that masks personal data on the device before any cloud model sees it.",
+     "BROWSER AGENT · PII REDACTION · SIH 2026", "TYPESCRIPT"),
+    ("komute-local", "Komute-Local", "PROTOTYPE",
+     "Offline driver verification: licence barcode, face match and number plate, all on a CPU.",
+     "EDGE VISION · OFFLINE · CPU INFERENCE", "PYTHON"),
+    ("rag-qb-answerer", "RAG-QB-answerer", "PROTOTYPE",
+     "Answers question banks from your own reference documents, with no external libraries.",
+     "RETRIEVAL · RAG · ZERO DEPENDENCIES", "JAVA 21"),
+    ("authentitrace", "AuthentiTrace", "LIVE",
+     "Media authenticity checks with a hash-chained audit ledger that shows any later change.",
+     "MEDIA FORENSICS · AUDIT TRAIL", "PYTHON"),
+    ("vaani-tutor", "Vaani Tutor", "LIVE",
+     "Voice-first tutor that helps Class 9 and 10 students learn in Telugu.",
+     "VOICE AI · INDIC LANGUAGES", "PYTHON"),
+    ("physiq-ai", "Physiq-AI", "LIVE",
+     "Workout logs, food tracking and an AI coach in one app.",
+     "LLM COACH · FULL-STACK", "REACT · SUPABASE · GEMINI"),
+]
+
+
+def about(theme):
+    t = THEMES[theme]
+    hl_size, hl_lead = 56, 64
+    head = wrap(ABOUT_HEADLINE, hl_size, INNER, display=True)
+    y = 40 + hl_size * _CAP
+    out = []
+    for i, line in enumerate(head):
+        ly = y + i * hl_lead
+        out.append(f'<g clip-path="url(#l{i})"><text class="h up" style="animation-delay:{i * .12:.2f}s" '
+                   f'x="{M}" y="{ly:.1f}">{html.escape(line)}</text></g>')
+    clips = "".join(f'<clipPath id="l{i}"><rect x="0" y="{y + i * hl_lead - hl_size:.1f}" width="{W}" '
+                    f'height="{hl_lead + 4}"/></clipPath>' for i in range(len(head)))
+    y_cols = y + (len(head) - 1) * hl_lead + 70
+    gap = 40
+    cw = (INNER - 2 * gap) / 3
+    max_lines = 0
+    for i, (label_, body) in enumerate(ABOUT_COLUMNS):
+        x = M + i * (cw + gap)
+        lines = wrap(body, 24, cw)
+        max_lines = max(max_lines, len(lines))
+        body_svg = "".join(f'<text x="{x:.1f}" y="{y_cols + 44 + j * 35:.1f}" class="b">{html.escape(s)}</text>'
+                           for j, s in enumerate(lines))
+        out.append(f'<g class="fade" style="animation-delay:{.45 + i * .12:.2f}s">'
+                   f'<rect x="{x:.1f}" y="{y_cols - 26:.1f}" width="28" height="3" fill="{t["accent"]}"/>'
+                   f'<text x="{x:.1f}" y="{y_cols:.1f}" class="n">{label_}</text>{body_svg}</g>')
+    y_rule = y_cols + 44 + (max_lines - 1) * 35 + 46
+    y_roles = y_rule + 42
+    h = round(y_roles + 30)
+    out.append(f'<line class="rule" x1="{M}" y1="{y_rule:.1f}" x2="{W - M}" y2="{y_rule:.1f}"/>')
+    out.append(f'<g class="fade" style="animation-delay:.9s"><text x="{M}" y="{y_roles:.1f}" class="n mu">OPEN TO</text>'
+               f'<text x="{M + 110}" y="{y_roles:.1f}" class="n fg">{ABOUT_ROLES}</text></g>')
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{html.escape(ABOUT_HEADLINE)}">
+<defs>{clips}
+<style>
+{font_css("D", "T", "MB")}
+.h{{font-family:'D';font-weight:900;font-size:{hl_size}px;letter-spacing:-1.5px;fill:{t["fg"]}}}
+.b{{font-family:'T';font-size:24px;fill:{t["fg"]};fill-opacity:.82}}
+.n{{font-family:'MB';font-weight:700;font-size:15px;letter-spacing:2px;fill:{t["accent"]}}}
+.mu{{fill:{t["muted"]}}}.fg{{fill:{t["fg"]}}}
+.rule{{stroke:{t["line"]};stroke-width:1.5;stroke-dasharray:{INNER};animation:draw 1.1s cubic-bezier(.7,0,.2,1) .7s backwards}}
+.up{{animation:up .9s cubic-bezier(.2,.8,.2,1) backwards}}
+.fade{{animation:fade .8s cubic-bezier(.2,.8,.2,1) backwards}}
+@keyframes up{{from{{transform:translateY({hl_lead}px)}}}}
+@keyframes fade{{from{{opacity:0;transform:translateY(12px)}}}}
+@keyframes draw{{from{{stroke-dashoffset:{INNER}}}}}
+{REDUCED_MOTION}
+</style></defs>
+{"".join(out)}
+</svg>
+"""
+
+
+def card(theme, index, title, status, pitch, tags, stack):
+    """Project card: border draws in, content rises, a live dot pulses."""
+    t = THEMES[theme]
+    w, h, p = 600, 350, 36
+    perim = 2 * (w - 3) + 2 * (h - 3)
+    delay = (index - 1) % 2 * .15 + (index - 1) // 2 * .1
+    lines = wrap(pitch, 25, w - 2 * p)[:3]
+    pitch_svg = "".join(f'<text x="{p}" y="{154 + j * 35}" class="b">{html.escape(s)}</text>' for j, s in enumerate(lines))
+    status_w = len(status) * (15 * 0.6 + 1.5)
+    dot_x = w - p - status_w - 14
+    live = status == "LIVE"
+    dot_fill = t["accent"] if live else t["muted"]
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(title)}: {html.escape(pitch)}">
+<style>
+{font_css("D", "T", "MB")}
+.d{{font-family:'D';font-weight:900;font-size:44px;letter-spacing:-1.2px;fill:{t["fg"]}}}
+.b{{font-family:'T';font-size:25px;fill:{t["fg"]};fill-opacity:.85}}
+.n{{font-family:'MB';font-weight:700;font-size:15px;letter-spacing:1.2px;fill:{t["accent"]}}}
+.mu{{fill:{t["muted"]}}}.fg{{fill:{t["fg"]}}}
+.box{{fill:none;stroke:{t["line"]};stroke-width:1.5;stroke-dasharray:{perim};animation:draw 1.2s cubic-bezier(.7,0,.2,1) {delay:.2f}s backwards}}
+.in{{animation:in .8s cubic-bezier(.2,.8,.2,1) {delay + .3:.2f}s backwards}}
+.pulse{{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out {delay + 1:.2f}s infinite}}
+.arrow{{animation:nudge 1.6s ease-in-out {delay + 1.2:.2f}s infinite alternate}}
+@keyframes draw{{from{{stroke-dashoffset:{perim}}}}}
+@keyframes in{{from{{opacity:0;transform:translateY(12px)}}}}
+@keyframes pulse{{from{{transform:scale(1);opacity:.7}}to{{transform:scale(3);opacity:0}}}}
+@keyframes nudge{{to{{transform:translate(4px,-4px)}}}}
+{REDUCED_MOTION}
+</style>
+<rect class="box" x="1.5" y="1.5" width="{w - 3}" height="{h - 3}"/>
+<g class="in">
+  <text x="{p}" y="52" class="n">{index:02d}</text>
+  {f'<circle class="pulse" cx="{dot_x:.1f}" cy="47.5" r="4" fill="{dot_fill}"/>' if live else ''}
+  <circle cx="{dot_x:.1f}" cy="47.5" r="4" fill="{dot_fill}"/>
+  <text x="{w - p}" y="52" text-anchor="end" class="n {'fg' if live else 'mu'}">{status}</text>
+  <text x="{p}" y="108" class="d">{html.escape(title)}</text>
+  {pitch_svg}
+  <text x="{p}" y="{h - 78}" class="n">{tags}</text>
+  <line x1="{p}" y1="{h - 58}" x2="{w - p}" y2="{h - 58}" stroke="{t["line"]}" stroke-width="1.5"/>
+  <text x="{p}" y="{h - 26}" class="n mu">{stack}</text>
+  <text x="{w - p - 30}" y="{h - 26}" text-anchor="end" class="n fg">VIEW CODE</text>
+</g>
+<g class="arrow"><path d="M{w - p - 16},{h - 26} L{w - p},{h - 42} M{w - p - 11},{h - 42} L{w - p},{h - 42} L{w - p},{h - 31}" fill="none" stroke="{t["accent"]}" stroke-width="2.5" stroke-linecap="square"/></g>
+</svg>
+"""
+
+
 def main():
     for theme in THEMES:
         (ASSETS / f"hero-{theme}.svg").write_text(hero(theme), encoding="utf-8")
@@ -213,6 +367,9 @@ def main():
             (ASSETS / f"contact-{slug}-{theme}.svg").write_text(
                 tile(theme, index, title, value, round(i * 0.15, 2)), encoding="utf-8")
         (ASSETS / f"stack-marquee-{theme}.svg").write_text(marquee(theme), encoding="utf-8")
+        (ASSETS / f"about-{theme}.svg").write_text(about(theme), encoding="utf-8")
+        for i, (slug, *fields) in enumerate(PROJECTS, start=1):
+            (ASSETS / f"project-{slug}-{theme}.svg").write_text(card(theme, i, *fields), encoding="utf-8")
     print("Built hero, labels, contact tiles and marquee for", ", ".join(THEMES))
 
 

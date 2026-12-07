@@ -17,6 +17,7 @@ THEMES = {
 # family name -> (file, weight). D = display, M = mono, MB = mono bold.
 FONTS = {
     "D": ("inter-900.woff2", 900),
+    "T": ("inter-400.woff2", 400),
     "M": ("jbmono-400.woff2", 400),
     "MB": ("jbmono-700.woff2", 700),
 }

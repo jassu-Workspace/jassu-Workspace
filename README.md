@@ -10,9 +10,10 @@
   <img alt="01 About" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-about-light.svg" width="100%">
 </picture>
 
-I build AI software that has to work under real limits: small machines, no GPU, weak or no network, and data that must stay private.
-
-Right now I am building **171-code** for Smart India Hackathon 2026 (ISRO problem statement 26171). It is a browser agent that removes personal data on the device before anything reaches a cloud model.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-dark.svg">
+  <img alt="I build AI systems that run where the data lives: on the device, offline, and private by default. Focus: on-device AI, LLM systems, product engineering. Open to AI Systems Engineer, ML Engineer (LLM / RAG) and Full-Stack AI Engineer roles." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-light.svg" width="100%">
+</picture>
 
 <br>
 
@@ -21,30 +22,38 @@ Right now I am building **171-code** for Smart India Hackathon 2026 (ISRO proble
   <img alt="02 Selected work" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-selected-work-light.svg" width="100%">
 </picture>
 
-#### 171-code
-On-device privacy layer for cloud AI. Personal data is masked in the browser before any cloud call.<br>
-<sub>TYPESCRIPT &nbsp;·&nbsp; IN PROGRESS &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/171-code">CODE</a></sub>
+<p>
+<a href="https://github.com/jassu-Workspace/171-code"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-dark.svg">
+  <img alt="171-code: browser agent that masks personal data on the device before any cloud model sees it" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/jassu-Workspace/Komute-Local"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-komute-local-dark.svg">
+  <img alt="Komute-Local: offline driver verification on a CPU" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-komute-local-light.svg" width="49%">
+</picture></a>
+</p>
+<p>
+<a href="https://github.com/jassu-Workspace/RAG-QB-answerer"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-dark.svg">
+  <img alt="RAG-QB-answerer: answers question banks from your own documents" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/jassu-Workspace/AuthentiTrace"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-dark.svg">
+  <img alt="AuthentiTrace: media authenticity checks with a hash-chained audit ledger" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-light.svg" width="49%">
+</picture></a>
+</p>
+<p>
+<a href="https://github.com/jassu-Workspace/bolo-tutor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-vaani-tutor-dark.svg">
+  <img alt="Vaani Tutor: voice-first Telugu tutor" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-vaani-tutor-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/jassu-Workspace/Physiq-AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-physiq-ai-dark.svg">
+  <img alt="Physiq-AI: workouts, food tracking and an AI coach" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-physiq-ai-light.svg" width="49%">
+</picture></a>
+</p>
 
-#### Vaani Tutor
-A voice-first tutor that helps Class 9 and 10 students learn in Telugu.<br>
-<sub>PYTHON &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://vaani-tutor.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/bolo-tutor">CODE</a></sub>
-
-#### AuthentiTrace
-Rule-based media authenticity checks. Every result is written to a hash-chained audit ledger, so nobody can quietly change it later.<br>
-<sub>PYTHON &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://authenti-trace.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/AuthentiTrace">CODE</a></sub>
-
-#### Komute-Local
-Offline driver verification. Licence barcode, face match and number plate checks run on a plain CPU.<br>
-<sub>PYTHON &nbsp;·&nbsp; PROTOTYPE &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/Komute-Local">CODE</a></sub>
-
-#### Physiq-AI
-Workout logs, food tracking and an AI coach in one app.<br>
-<sub>REACT · SUPABASE · GEMINI &nbsp;·&nbsp; LIVE &nbsp;·&nbsp; <a href="https://physiq-ai.vercel.app">OPEN</a> &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/Physiq-AI">CODE</a></sub>
-
-#### RAG-QB-answerer
-Answers question banks from your own reference documents. Java 21 backend with no external JARs.<br>
-<sub>JAVA &nbsp;·&nbsp; <a href="https://github.com/jassu-Workspace/RAG-QB-answerer">CODE</a></sub>
-
+<sub>LIVE DEMOS &nbsp; <a href="https://vaani-tutor.vercel.app">Vaani Tutor</a> &nbsp;·&nbsp; <a href="https://authenti-trace.vercel.app">AuthentiTrace</a> &nbsp;·&nbsp; <a href="https://physiq-ai.vercel.app">Physiq-AI</a></sub><br>
 <sub>More work, including a Rust file explorer and quantized OCR models, is in <a href="https://github.com/jassu-Workspace?tab=repositories">repositories</a>.</sub>
 
 <br>
