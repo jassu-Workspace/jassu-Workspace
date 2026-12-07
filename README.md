@@ -54,6 +54,11 @@ Answers question banks from your own reference documents. Java 21 backend with n
   <img alt="03 Stack" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-stack-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-marquee-dark.svg">
+  <img alt="" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-marquee-light.svg" width="100%">
+</picture>
+
 **AI and ML** &nbsp; RAG, embeddings and pgvector, ONNX Runtime Web (WebGPU, WASM), quantized models on CPU, Gemini and Groq APIs<br>
 **Backend** &nbsp; Python, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21<br>
 **Frontend** &nbsp; TypeScript, React 19, Next.js 16, Tailwind CSS 4<br>
@@ -78,7 +83,20 @@ Answers question banks from your own reference documents. Java 21 backend with n
   <img alt="05 Contact" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/label-contact-light.svg" width="100%">
 </picture>
 
-**Portfolio** &nbsp; [jaswanth.dpdns.org](https://jaswanth.dpdns.org/)
+<p>
+<a href="https://jaswanth.dpdns.org/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-portfolio-dark.svg">
+  <img alt="Portfolio: jaswanth.dpdns.org" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-portfolio-light.svg" width="32%">
+</picture></a>
+<a href="https://www.linkedin.com/in/jaswanth-sri-sai-venkat-dangeti-639aa9348/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-linkedin-dark.svg">
+  <img alt="LinkedIn: Jaswanth Sri Sai Venkat Dangeti" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-linkedin-light.svg" width="32%">
+</picture></a>
+<a href="mailto:jaswanthsrisai096@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-email-dark.svg">
+  <img alt="Email: jaswanthsrisai096@gmail.com" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-email-light.svg" width="32%">
+</picture></a>
+</p>
 
 <br>
 

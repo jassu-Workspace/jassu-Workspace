@@ -125,13 +125,95 @@ def label(theme, num, title):
 """
 
 
+CONTACTS = [  # slug, index, title, value shown (links live in the README)
+    ("portfolio", "01", "PORTFOLIO", "JASWANTH.DPDNS.ORG"),
+    ("linkedin", "02", "LINKEDIN", "IN/JASWANTH-SRI-SAI-VENKAT-DANGETI"),
+    ("email", "03", "EMAIL", "JASWANTHSRISAI096@GMAIL.COM"),
+]
+
+STACK = ["PYTHON", "FASTAPI", "CELERY", "REDIS", "PGVECTOR", "ONNX RUNTIME", "WEBGPU",
+         "NEXT.JS", "REACT", "TYPESCRIPT", "TAILWIND", "SUPABASE", "RUST", "JAVA"]
+
+
+def tile(theme, index, title, value, delay):
+    """Contact tile: border draws on load, arrow keeps nudging toward the link."""
+    t = THEMES[theme]
+    w, h, p = 400, 170, 28
+    perim = 2 * (w - 3) + 2 * (h - 3)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{title}: {value}">
+<style>
+{font_css("D", "M", "MB")}
+.d{{font-family:'D';font-weight:900;font-size:46px;letter-spacing:-1px;fill:{t["fg"]}}}
+.n{{font-family:'MB';font-weight:700;font-size:14px;letter-spacing:2px;fill:{t["accent"]}}}
+.v{{font-family:'M';font-size:13.5px;letter-spacing:.5px;fill:{t["muted"]}}}
+.box{{fill:none;stroke:{t["line"]};stroke-width:1.5;stroke-dasharray:{perim};animation:draw 1.2s cubic-bezier(.7,0,.2,1) {delay}s backwards}}
+.in{{animation:in .8s cubic-bezier(.2,.8,.2,1) {delay + .35:.2f}s backwards}}
+.arrow{{animation:nudge 1.6s ease-in-out {delay + 1:.2f}s infinite alternate}}
+@keyframes draw{{from{{stroke-dashoffset:{perim}}}}}
+@keyframes in{{from{{opacity:0;transform:translateY(10px)}}}}
+@keyframes nudge{{to{{transform:translate(4px,-4px)}}}}
+{REDUCED_MOTION}
+</style>
+<rect class="box" x="1.5" y="1.5" width="{w - 3}" height="{h - 3}"/>
+<g class="in">
+  <text x="{p}" y="44" class="n">{index}</text>
+  <text x="{p}" y="104" class="d">{title}</text>
+  <text x="{p}" y="140" class="v">{value}</text>
+</g>
+<g class="arrow"><path d="M{w - p - 18},48 L{w - p},30 M{w - p - 13},30 L{w - p},30 L{w - p},43" fill="none" stroke="{t["accent"]}" stroke-width="2.5" stroke-linecap="square"/></g>
+</svg>
+"""
+
+
+def marquee(theme):
+    """Endless stack ticker: alternating solid and outlined words, orange squares between."""
+    t = THEMES[theme]
+    h, size, gap = 96, 44, 30
+    sq = 10
+    parts, x = [], 0.0
+    for i, word in enumerate(STACK):
+        cls = "d" if i % 2 == 0 else "d o"
+        parts.append(f'<text x="{x:.1f}" y="64" class="{cls}">{word}</text>')
+        x += em_width(word) * size + gap
+        parts.append(f'<rect x="{x:.1f}" y="{50 - sq / 2:.1f}" width="{sq}" height="{sq}" fill="{t["accent"]}"/>')
+        x += sq + gap
+    run = x
+    words = "\n".join(parts)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="Stack: {", ".join(STACK).title()}">
+<defs>
+<linearGradient id="fade" x1="0" x2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/>
+  <stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<mask id="edges"><rect width="{W}" height="{h}" fill="url(#fade)"/></mask>
+<style>
+{font_css("D")}
+.d{{font-family:'D';font-weight:900;font-size:{size}px;fill:{t["fg"]}}}
+.o{{fill:none;stroke:{t["fg"]};stroke-width:1.2}}
+.run{{animation:run {run / 70:.1f}s linear infinite}}
+@keyframes run{{to{{transform:translateX(-{run:.1f}px)}}}}
+{REDUCED_MOTION}
+</style>
+</defs>
+<g mask="url(#edges)"><g class="run">
+<g>{words}</g>
+<g transform="translate({run:.1f},0)">{words}</g>
+</g></g>
+</svg>
+"""
+
+
 def main():
     for theme in THEMES:
         (ASSETS / f"hero-{theme}.svg").write_text(hero(theme), encoding="utf-8")
         for num, title in SECTIONS:
             slug = title.lower().replace(" ", "-")
             (ASSETS / f"label-{slug}-{theme}.svg").write_text(label(theme, num, title), encoding="utf-8")
-    print("Built hero and", len(SECTIONS), "labels for", ", ".join(THEMES))
+        for i, (slug, index, title, value) in enumerate(CONTACTS):
+            (ASSETS / f"contact-{slug}-{theme}.svg").write_text(
+                tile(theme, index, title, value, round(i * 0.15, 2)), encoding="utf-8")
+        (ASSETS / f"stack-marquee-{theme}.svg").write_text(marquee(theme), encoding="utf-8")
+    print("Built hero, labels, contact tiles and marquee for", ", ".join(THEMES))
 
 
 if __name__ == "__main__":
