@@ -119,13 +119,8 @@ All repositories: [github.com/jassu-Workspace](https://github.com/jassu-Workspac
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jassu-Workspace&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&icon_color=F472B6#gh-dark-mode-only" />
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jassu-Workspace&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0E7490&text_color=334155&icon_color=DB2777#gh-light-mode-only" />
-
-<br />
-
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jassu-Workspace&layout=compact&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1#gh-dark-mode-only" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jassu-Workspace&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0E7490&text_color=334155#gh-light-mode-only" />
+<img alt="GitHub stats and top languages" src="assets/stats-dark.svg#gh-dark-mode-only" width="840" />
+<img alt="GitHub stats and top languages" src="assets/stats-light.svg#gh-light-mode-only" width="840" />
 
 <br />
 
