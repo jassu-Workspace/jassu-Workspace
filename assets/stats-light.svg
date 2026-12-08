@@ -16,8 +16,8 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <text x="56" y="40" class="m mu">LAST 12 MONTHS</text>
-<text x="1144" y="40" text-anchor="end" class="m mu">UPDATED 2026-12-07</text>
-<g class="fade" style="animation-delay:0.10s"><text x="56.0" y="140" class="d" font-size="88" fill="#0E0E0C">231</text><text x="58.0" y="174" class="m mu">CONTRIBUTIONS</text></g>
+<text x="1144" y="40" text-anchor="end" class="m mu">UPDATED 2026-12-08</text>
+<g class="fade" style="animation-delay:0.10s"><text x="56.0" y="140" class="d" font-size="88" fill="#0E0E0C">223</text><text x="58.0" y="174" class="m mu">CONTRIBUTIONS</text></g>
 <g class="fade" style="animation-delay:0.22s"><text x="418.7" y="140" class="d" font-size="88" fill="#E8490F">1</text><text x="420.7" y="174" class="m mu">DAY CURRENT STREAK</text></g>
 <g class="fade" style="animation-delay:0.34s"><text x="781.3" y="140" class="d" font-size="88" fill="#0E0E0C">4</text><text x="783.3" y="174" class="m mu">DAY LONGEST STREAK</text></g>
 <text x="56.0" y="224" class="m mu sm">DEC</text>
@@ -480,29 +480,30 @@
 <rect x="1065.6" y="297.8" width="16.6" height="16.6" rx="2" fill="#E8490F"/>
 <rect x="1065.6" y="318.4" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 <rect x="1065.6" y="339.0" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
-<rect x="1065.6" y="359.6" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
+<rect x="1065.6" y="359.6" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 </g>
 <g class="pop" style="animation-delay:1.200s">
 <rect x="1086.2" y="236.0" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
-<rect x="1086.2" y="256.6" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
-<rect x="1086.2" y="277.2" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
-<rect x="1086.2" y="297.8" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
+<rect x="1086.2" y="256.6" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
+<rect x="1086.2" y="277.2" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
+<rect x="1086.2" y="297.8" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 <rect x="1086.2" y="318.4" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 <rect x="1086.2" y="339.0" width="16.6" height="16.6" rx="2" fill="#EE6D38"/>
 <rect x="1086.2" y="359.6" width="16.6" height="16.6" rx="2" fill="#E8490F"/>
 </g>
 <g class="pop" style="animation-delay:1.218s">
 <rect x="1106.8" y="236.0" width="16.6" height="16.6" rx="2" fill="#E8490F"/>
-<rect x="1106.8" y="256.6" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
+<rect x="1106.8" y="256.6" width="16.6" height="16.6" rx="2" fill="#F59A72"/>
 <rect x="1106.8" y="277.2" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 <rect x="1106.8" y="297.8" width="16.6" height="16.6" rx="2" fill="#EE6D38"/>
 <rect x="1106.8" y="318.4" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
-<rect x="1106.8" y="339.0" width="16.6" height="16.6" rx="2" fill="#E8490F"/>
-<rect x="1106.8" y="359.6" width="16.6" height="16.6" rx="2" fill="#F7C6AE"/>
+<rect x="1106.8" y="339.0" width="16.6" height="16.6" rx="2" fill="#EE6D38"/>
+<rect x="1106.8" y="359.6" width="16.6" height="16.6" rx="2" fill="#F59A72"/>
 </g>
 <g class="pop" style="animation-delay:1.236s">
 <rect x="1127.4" y="236.0" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 <rect x="1127.4" y="256.6" width="16.6" height="16.6" rx="2" fill="#E8490F"/>
+<rect x="1127.4" y="277.2" width="16.6" height="16.6" rx="2" fill="#E4DFD4"/>
 </g>
 <text x="1052.0" y="406.2" text-anchor="end" class="m mu sm">LESS</text>
 <rect x="1064.0" y="395.2" width="12" height="12" rx="2" fill="#E4DFD4"/>
@@ -512,7 +513,7 @@
 <rect x="1128.0" y="395.2" width="12" height="12" rx="2" fill="#E8490F"/>
 <text x="56" y="406.2" class="m mu sm">ONE SQUARE = ONE DAY</text>
 <line x1="56" y1="436.2" x2="1144" y2="436.2" class="rule"/>
-<text x="56.0" y="498.2" class="d" font-size="40" fill="#0E0E0C">193</text><text x="57.0" y="524.2" class="m mu sm">COMMITS</text>
+<text x="56.0" y="498.2" class="d" font-size="40" fill="#0E0E0C">185</text><text x="57.0" y="524.2" class="m mu sm">COMMITS</text>
 <text x="273.6" y="498.2" class="d" font-size="40" fill="#0E0E0C">15</text><text x="274.6" y="524.2" class="m mu sm">PULL REQUESTS</text>
 <text x="491.2" y="498.2" class="d" font-size="40" fill="#0E0E0C">17</text><text x="492.2" y="524.2" class="m mu sm">REPOSITORIES</text>
 <text x="708.8" y="498.2" class="d" font-size="40" fill="#0E0E0C">4</text><text x="709.8" y="524.2" class="m mu sm">STARS</text>
