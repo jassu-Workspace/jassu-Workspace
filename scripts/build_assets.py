@@ -65,7 +65,7 @@ def hero(theme):
     h = round(y_b + 44)
     ox, oy = W - M - 12, y_b - 5
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="Jaswanth Sri Sai Venkat Dangeti. AI Systems Engineer.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="Jaswanth Sri Sai Venkat Dangeti. AI Full-Stack Engineer at Indus Network LLC.">
 <defs>
 <clipPath id="c1"><rect x="0" y="{y1 - _CAP * s1 - 8:.1f}" width="{W}" height="{_CAP * s1 + 16:.1f}"/></clipPath>
 <clipPath id="c2"><rect x="0" y="{y2 - _CAP * s2 - 6:.1f}" width="{W}" height="{_CAP * s2 + 12:.1f}"/></clipPath>
@@ -92,8 +92,8 @@ def hero(theme):
 
 <g class="fade f1">
   <rect x="{M}" y="60" width="9" height="9" fill="{t["accent"]}"/>
-  <text x="{M + 22}" y="69" class="m">AI SYSTEMS ENGINEER</text>
-  <text x="{W - M}" y="69" text-anchor="end" class="m mu">FULL-STACK PRODUCT BUILDER</text>
+  <text x="{M + 22}" y="69" class="m">AI FULL-STACK ENGINEER</text>
+  <text x="{W - M}" y="69" text-anchor="end" class="m mu">INDUS NETWORK LLC</text>
 </g>
 <line class="rule" x1="{M}" y1="{y_rule1}" x2="{W - M}" y2="{y_rule1}"/>
 
@@ -155,8 +155,8 @@ CONTACTS = [  # slug, index, title, value shown (links live in the README)
     ("email", "03", "EMAIL", "JASWANTHSRISAI096@GMAIL.COM"),
 ]
 
-STACK = ["PYTHON", "FASTAPI", "CELERY", "REDIS", "PGVECTOR", "ONNX RUNTIME", "WEBGPU",
-         "NEXT.JS", "REACT", "TYPESCRIPT", "TAILWIND", "SUPABASE", "RUST", "JAVA"]
+STACK = ["PYTHON", "FASTAPI", "CELERY", "REDIS", "PGVECTOR", "PYTORCH", "ONNX RUNTIME", "WEBGPU",
+         "NEXT.JS", "REACT", "TYPESCRIPT", "TAILWIND", "SUPABASE", "DOCKER", "RUST", "JAVA"]
 
 
 def tile(theme, index, title, value, delay):
@@ -227,34 +227,34 @@ def marquee(theme):
 """
 
 
-ABOUT_HEADLINE = "I build AI systems that run where the data lives: on the device, offline, and private by default."
+ABOUT_HEADLINE = "I write production software for AI products, from the React screens to the models behind them."
 ABOUT_COLUMNS = [
-    ("01  ON-DEVICE AI", "Inference in the browser with ONNX Runtime Web on WebGPU and WASM. Quantized models that run on a plain CPU."),
-    ("02  LLM SYSTEMS", "RAG over real documents with pgvector. Agents whose safety checks live in code, not in the prompt."),
-    ("03  PRODUCT ENGINEERING", "FastAPI, Celery and Redis on the back end. Next.js and React on the front. Deployed, not just demoed."),
+    ("01  INDUS NETWORK", "Full Stack Engineer. I work on five projects headed for production and contribute to live driver verification."),
+    ("02  FULL-STACK", "React and Next.js screens, FastAPI services, and tests before release."),
+    ("03  APPLIED AI", "Retrieval, OCR, and models that run in the browser or on a CPU."),
 ]
-ABOUT_ROLES = "AI SYSTEMS ENGINEER  ·  ML ENGINEER (LLM / RAG)  ·  FULL-STACK AI ENGINEER"
+ABOUT_ROLES = "AI FULL-STACK ENGINEER  ·  AI ENGINEER  ·  FORWARD DEPLOYED ENGINEER"
 
 # slug, title, status, one-line pitch, role tags, stack
 PROJECTS = [
-    ("171-code", "171-code", "IN PROGRESS",
-     "Browser agent that masks personal data on the device before any cloud model sees it.",
-     "BROWSER AGENT · PII REDACTION · SIH 2026", "TYPESCRIPT"),
-    ("komute-local", "Komute-Local", "PROTOTYPE",
-     "Offline driver verification: licence barcode, face match and number plate, all on a CPU.",
+    ("komute-local", "Komute Local", "PROTOTYPE",
+     "Offline driver verification. Median check: 1.43 s on a CPU.",
      "EDGE VISION · OFFLINE · CPU INFERENCE", "PYTHON"),
-    ("rag-qb-answerer", "RAG-QB-answerer", "PROTOTYPE",
-     "Answers question banks from your own reference documents, with no external libraries.",
-     "RETRIEVAL · RAG · ZERO DEPENDENCIES", "JAVA 21"),
-    ("authentitrace", "AuthentiTrace", "LIVE",
-     "Media authenticity checks with a hash-chained audit ledger that shows any later change.",
-     "MEDIA FORENSICS · AUDIT TRAIL", "PYTHON"),
     ("vaani-tutor", "Vaani Tutor", "LIVE",
-     "Voice-first tutor that helps Class 9 and 10 students learn in Telugu.",
-     "VOICE AI · INDIC LANGUAGES", "PYTHON"),
-    ("physiq-ai", "Physiq-AI", "LIVE",
-     "Workout logs, food tracking and an AI coach in one app.",
-     "LLM COACH · FULL-STACK", "REACT · SUPABASE · GEMINI"),
+     "Voice physics tutor in Telugu and English, with 313 passing tests.",
+     "VOICE AI · INDIC LANGUAGES", "REACT · FASTAPI · DOCKER"),
+    ("171-code", "Project 171", "IN PROGRESS",
+     "Masks personal data before a cloud model sees it. Found 247 of 250 items on synthetic pages.",
+     "BROWSER AGENT · PII REDACTION · SIH 2026", "TYPESCRIPT · ONNX RUNTIME WEB"),
+    ("lightning-ocr", "Lightning OCR", "RESEARCH",
+     "53% smaller OCR model. Matched all 24 synthetic test slips.",
+     "QUANTIZATION · CPU INFERENCE", "PYTHON · LLAMA.CPP"),
+    ("authentitrace-vision", "AuthentiTrace Vision", "EXPERIMENTAL",
+     "Image forensics. ROC-AUC: 0.995 on familiar sources, 0.556 on unseen ones.",
+     "VISION TRANSFORMER · FINE-TUNING", "PYTORCH · ONNX"),
+    ("rag-qb-answerer", "Question Bank", "PROTOTYPE",
+     "Answers exam papers from your notes. Java 21, 68 passing tests.",
+     "RETRIEVAL · RAG · ZERO DEPENDENCIES", "JAVA 21"),
 ]
 
 
@@ -316,7 +316,8 @@ def card(theme, index, title, status, pitch, tags, stack):
     w, h, p = 600, 350, 36
     perim = 2 * (w - 3) + 2 * (h - 3)
     delay = (index - 1) % 2 * .15 + (index - 1) // 2 * .1
-    lines = wrap(pitch, 25, w - 2 * p)[:3]
+    lines = wrap(pitch, 25, w - 2 * p)
+    assert len(lines) <= 3, f"{title}: pitch does not fit the card"
     pitch_svg = "".join(f'<text x="{p}" y="{154 + j * 35}" class="b">{html.escape(s)}</text>' for j, s in enumerate(lines))
     status_w = len(status) * (15 * 0.6 + 1.5)
     dot_x = w - p - status_w - 14
@@ -358,10 +359,10 @@ def card(theme, index, title, status, pitch, tags, stack):
 
 
 STACK_GROUPS = [
-    ("01  AI AND ML", ["RAG pipelines", "Embeddings, pgvector", "ONNX Runtime Web", "WebGPU and WASM", "Quantized models", "Gemini, Groq APIs"]),
+    ("01  AI AND ML", ["PyTorch", "RAG pipelines", "Embeddings, pgvector", "ONNX Runtime Web", "WebGPU and WASM", "Quantized models", "Gemini, Groq APIs"]),
     ("02  BACKEND AND DATA", ["Python 3.12", "FastAPI", "Celery, Redis", "PostgreSQL", "Supabase", "Java 21"]),
     ("03  FRONTEND", ["TypeScript", "React 19", "Next.js 16", "Tailwind CSS 4"]),
-    ("04  SYSTEMS AND TOOLS", ["Rust", "Git, GitHub Actions", "Vercel"]),
+    ("04  SYSTEMS AND TOOLS", ["Docker", "Rust", "Git, GitHub Actions", "Vercel"]),
 ]
 
 

@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/hero-dark.svg">
-  <img alt="Jaswanth Sri Sai Venkat Dangeti. AI Systems Engineer and Full-Stack Product Builder." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/hero-light.svg" width="100%">
+  <img alt="Jaswanth Sri Sai Venkat Dangeti. AI Full-Stack Engineer at Indus Network LLC." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/hero-light.svg" width="100%">
 </picture>
 
 <br>
@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-dark.svg">
-  <img alt="I build AI systems that run where the data lives: on the device, offline, and private by default. Focus: on-device AI, LLM systems, product engineering. Open to AI Systems Engineer, ML Engineer (LLM / RAG) and Full-Stack AI Engineer roles." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-light.svg" width="100%">
+  <img alt="I write production software for AI products, from the React screens to the models behind them. Indus Network: Full Stack Engineer. I work on five projects headed for production and contribute to live driver verification. Full-Stack: React and Next.js screens, FastAPI services, and tests before release. Applied AI: Retrieval, OCR, and models that run in the browser or on a CPU. Open to AI Full-Stack Engineer, AI Engineer and Forward Deployed Engineer roles." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-light.svg" width="100%">
 </picture>
 
 <br>
@@ -23,38 +23,46 @@
 </picture>
 
 <p>
-<a href="https://github.com/jassu-Workspace/171-code"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-dark.svg">
-  <img alt="171-code: browser agent that masks personal data on the device before any cloud model sees it" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-light.svg" width="49%">
-</picture></a>
 <a href="https://github.com/jassu-Workspace/Komute-Local"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-komute-local-dark.svg">
-  <img alt="Komute-Local: offline driver verification on a CPU" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-komute-local-light.svg" width="49%">
+  <img alt="Komute Local (prototype): Offline driver verification. Median check: 1.43 s on a CPU." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-komute-local-light.svg" width="49%">
 </picture></a>
-</p>
-<p>
-<a href="https://github.com/jassu-Workspace/RAG-QB-answerer"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-dark.svg">
-  <img alt="RAG-QB-answerer: answers question banks from your own documents" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-light.svg" width="49%">
-</picture></a>
-<a href="https://github.com/jassu-Workspace/AuthentiTrace"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-dark.svg">
-  <img alt="AuthentiTrace: media authenticity checks with a hash-chained audit ledger" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-light.svg" width="49%">
-</picture></a>
-</p>
-<p>
 <a href="https://github.com/jassu-Workspace/bolo-tutor"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-vaani-tutor-dark.svg">
-  <img alt="Vaani Tutor: voice-first Telugu tutor" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-vaani-tutor-light.svg" width="49%">
+  <img alt="Vaani Tutor (live): Voice physics tutor in Telugu and English, with 313 passing tests." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-vaani-tutor-light.svg" width="49%">
 </picture></a>
-<a href="https://github.com/jassu-Workspace/Physiq-AI"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-physiq-ai-dark.svg">
-  <img alt="Physiq-AI: workouts, food tracking and an AI coach" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-physiq-ai-light.svg" width="49%">
+</p>
+<p>
+<a href="https://github.com/jassu-Workspace/171-code"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-dark.svg">
+  <img alt="Project 171 (in progress): Masks personal data before a cloud model sees it. Found 247 of 250 items on synthetic pages." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-171-code-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/jassu-Workspace/LightOCR-WeightSpace"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-lightning-ocr-dark.svg">
+  <img alt="Lightning OCR (research): 53% smaller OCR model. Matched all 24 synthetic test slips." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-lightning-ocr-light.svg" width="49%">
+</picture></a>
+</p>
+<p>
+<a href="https://github.com/jassu-Workspace/authentitrace-image-forensics"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-vision-dark.svg">
+  <img alt="AuthentiTrace Vision (experimental): Image forensics. ROC-AUC: 0.995 on familiar sources, 0.556 on unseen ones." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-authentitrace-vision-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/jassu-Workspace/RAG-QB-answerer"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-dark.svg">
+  <img alt="Question Bank (prototype): Answers exam papers from your notes. Java 21, 68 passing tests." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/project-rag-qb-answerer-light.svg" width="49%">
 </picture></a>
 </p>
 
-<sub>LIVE DEMOS &nbsp; <a href="https://vaani-tutor.vercel.app">Vaani Tutor</a> &nbsp;·&nbsp; <a href="https://authenti-trace.vercel.app">AuthentiTrace</a> &nbsp;·&nbsp; <a href="https://physiq-ai.vercel.app">Physiq-AI</a></sub><br>
-<sub>More work, including a Rust file explorer and quantized OCR models, is in <a href="https://github.com/jassu-Workspace?tab=repositories">repositories</a>.</sub>
+<sub>LIVE DEMO &nbsp; <a href="https://vaani-tutor.vercel.app">Vaani Tutor</a></sub><br>
+<sub>More work, including a Rust file explorer and an Instagram reply tool, is in <a href="https://github.com/jassu-Workspace?tab=repositories">repositories</a>.</sub>
+
+### Open source
+
+- [PhoneBox #884](https://github.com/ersinkoc/phonebox/pull/884): choose which Windows audio output the phone captures. Merged.
+- [PhoneBox #1317](https://github.com/ersinkoc/phonebox/pull/1317): choose which power controls appear on the phone. Merged.
+- [PhoneBox #726](https://github.com/ersinkoc/phonebox/pull/726): show quota resets in the phone's own time zone. Merged.
+- [Recordly #1393](https://github.com/webadderallorg/Recordly/pull/1393): open the export menu with Ctrl or Cmd + E. Merged.
+- [redis-py #4718](https://github.com/redis/redis-py/pull/4718): let a Pub/Sub worker stop promptly during a long polling interval. Proposed.
 
 <br>
 
@@ -70,7 +78,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-dark.svg">
-  <img alt="AI and ML: RAG pipelines, embeddings and pgvector, ONNX Runtime Web, WebGPU and WASM, quantized models, Gemini and Groq APIs. Backend and data: Python 3.12, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21. Frontend: TypeScript, React 19, Next.js 16, Tailwind CSS 4. Systems and tools: Rust, Git, GitHub Actions, Vercel." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-light.svg" width="100%">
+  <img alt="AI and ML: PyTorch, RAG pipelines, embeddings and pgvector, ONNX Runtime Web, WebGPU and WASM, quantized models, Gemini and Groq APIs. Backend and data: Python 3.12, FastAPI, Celery, Redis, PostgreSQL, Supabase, Java 21. Frontend: TypeScript, React 19, Next.js 16, Tailwind CSS 4. Systems and tools: Docker, Rust, Git, GitHub Actions, Vercel." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/stack-light.svg" width="100%">
 </picture>
 
 <br>
@@ -97,7 +105,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-portfolio-dark.svg">
   <img alt="Portfolio: jaswanth.dpdns.org" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-portfolio-light.svg" width="32%">
 </picture></a>
-<a href="https://www.linkedin.com/in/jaswanth-sri-sai-venkat-dangeti-639aa9348/"><picture>
+<a href="https://www.linkedin.com/in/jaswanth-sri-sai-venkat-dangeti-40ab35243/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-linkedin-dark.svg">
   <img alt="LinkedIn: Jaswanth Sri Sai Venkat Dangeti" src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/contact-linkedin-light.svg" width="32%">
 </picture></a>
