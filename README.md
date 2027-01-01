@@ -56,6 +56,11 @@
 <sub>LIVE DEMO &nbsp; <a href="https://vaani-tutor.vercel.app">Vaani Tutor</a></sub><br>
 <sub>More work, including a Rust file explorer and an Instagram reply tool, is in <a href="https://github.com/jassu-Workspace?tab=repositories">repositories</a>.</sub>
 
+### Research
+
+- **How Stable Are Explanations Under Noise?** Co-author (4th of 6). Submitted to WAMS 2027, under review. A CNN kept 94% of its predictions at 10 dB noise, while explanation similarity fell from 0.75 to 0.37.
+- **[Skimmer](https://github.com/jassu-Workspace/skimmer)** (in progress): a hybrid language model I am building from scratch. Without its planner, the 40M-parameter hybrid had 4.5% lower validation loss than Transformer++ on seed 0. Seeds 1 and 2 are pending.
+
 ### Open source
 
 - [PhoneBox #884](https://github.com/ersinkoc/phonebox/pull/884): choose which Windows audio output the phone captures. Merged.
