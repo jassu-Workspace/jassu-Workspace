@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-dark.svg">
-  <img alt="I write production software for AI products, from the React screens to the models behind them. Indus Network: Full Stack Engineer. I work on five projects headed for production and contribute to live driver verification. Full-Stack: React and Next.js screens, FastAPI services, and tests before release. Applied AI: Retrieval, OCR, and models that run in the browser or on a CPU. Open to AI Full-Stack Engineer, AI Engineer and Forward Deployed Engineer roles." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-light.svg" width="100%">
+  <img alt="I write production software for AI products, from the React screens to the models behind them. Indus Network: Full Stack Engineer on four projects: Komute, PawStay, Indus Defender and HomeCrew. I contribute to live driver verification. Full-Stack: React and Next.js screens, FastAPI services, and tests before release. Applied AI: Retrieval, OCR, and models that run in the browser or on a CPU. Open to AI Full-Stack Engineer, AI Engineer and Forward Deployed Engineer roles." src="https://github.com/jassu-Workspace/jassu-Workspace/raw/main/assets/about-light.svg" width="100%">
 </picture>
 
 <br>

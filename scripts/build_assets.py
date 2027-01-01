@@ -229,7 +229,7 @@ def marquee(theme):
 
 ABOUT_HEADLINE = "I write production software for AI products, from the React screens to the models behind them."
 ABOUT_COLUMNS = [
-    ("01  INDUS NETWORK", "Full Stack Engineer. I work on five projects headed for production and contribute to live driver verification."),
+    ("01  INDUS NETWORK", "Full Stack Engineer on four projects: Komute, PawStay, Indus Defender and HomeCrew. I contribute to live driver verification."),
     ("02  FULL-STACK", "React and Next.js screens, FastAPI services, and tests before release."),
     ("03  APPLIED AI", "Retrieval, OCR, and models that run in the browser or on a CPU."),
 ]
